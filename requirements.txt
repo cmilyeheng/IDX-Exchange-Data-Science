@@ -1,0 +1,14 @@
+# Core analysis, modelling and scripts (Google Colab already provides most of these)
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+matplotlib
+seaborn
+geopandas
+requests
+
+# Prediction app
+streamlit
+joblib
